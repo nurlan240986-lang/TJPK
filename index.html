@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AITU College - Заманауи цифрлық білім беру платформасы</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- CSS stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="dark-theme">
+    <!-- Background Glow Elements -->
+    <div class="glow-bg">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#home" class="logo-area" id="logo-btn">
+                <div class="logo-icon">
+                    <i data-lucide="cpu" class="neon-icon"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">NEO</span>
+                    <span class="logo-sub">COLLEGE</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" data-page="home"><span data-translate="nav.home">Басты бет</span></a>
+                <a href="#about" class="nav-link" data-page="about"><span data-translate="nav.about">Колледж туралы</span></a>
+                <a href="#specialties" class="nav-link" data-page="specialties"><span data-translate="nav.specialties">Мамандықтар</span></a>
+                <a href="#admission" class="nav-link" data-page="admission"><span data-translate="nav.admission">Қабылдау комиссиясы</span></a>
+                <a href="#internships" class="nav-link" data-page="internships"><span data-translate="nav.internships">Тәжірибе</span></a>
+                <a href="#dormitory" class="nav-link" data-page="dormitory"><span data-translate="nav.dormitory">Жатақхана</span></a>
+                <a href="#gallery" class="nav-link" data-page="gallery"><span data-translate="nav.gallery">Галерея</span></a>
+                <a href="#news" class="nav-link" data-page="news"><span data-translate="nav.news">Жаңалықтар</span></a>
+                <a href="#contacts" class="nav-link" data-page="contacts"><span data-translate="nav.contacts">Байланыс</span></a>
+                <a href="#admin" class="nav-link admin-nav-link" data-page="admin" style="display: none;"><span data-translate="nav.admin">Админ</span></a>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Theme Switcher -->
+                <button class="action-btn" id="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+
+                <!-- Language Selector -->
+                <div class="lang-selector">
+                    <button class="lang-btn" id="lang-btn">
+                        <span id="current-lang">KZ</span>
+                        <i data-lucide="chevron-down" class="chevron-icon"></i>
+                    </button>
+                    <div class="lang-dropdown" id="lang-dropdown">
+                        <button class="lang-option" data-lang="kk">Қазақша (KZ)</button>
+                        <button class="lang-option" data-lang="ru">Русский (RU)</button>
+                        <button class="lang-option" data-lang="en">English (EN)</button>
+                    </div>
+                </div>
+
+                <!-- Admin Access Toggle Quick Button -->
+                <button class="action-btn" id="admin-quick-btn" title="Admin Panel">
+                    <i data-lucide="shield-check"></i>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+                    <i data-lucide="menu" class="menu-open"></i>
+                    <i data-lucide="x" class="menu-close"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main View Content -->
+    <main class="main-content">
+        <!-- HOME PAGE -->
+        <section class="page-section active" id="page-home">
+            <!-- Hero Banner -->
+            <div class="hero-section">
+                <div class="container hero-container">
+                    <div class="hero-content">
+                        <div class="badge neon-border"><span data-translate="hero.badge">Болашақ білім беру платформасы</span></div>
+                        <h1 class="hero-title" id="dynamic-hero-title">
+                            <span class="text-gradient">NEO COLLEGE</span> <br>
+                            <span class="sub-text">2026-2027</span>
+                        </h1>
+                        <p class="hero-desc" data-translate="hero.desc">
+                            Жасанды интеллектпен біріктірілген инновациялық мамандықтар, халықаралық серіктестер және жайлы жатақхана. Цифрлық әлемдегі сіздің сәтті қадамыңыз!
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#admission" class="btn btn-primary btn-glow">
+                                <span data-translate="hero.apply">Онлайн қабылдау</span>
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                            <button class="btn btn-secondary" id="hero-ai-btn">
+                                <i data-lucide="bot"></i>
+                                <span data-translate="hero.aiConsult">AI Кеңесшімен чат</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <!-- Holographic 3D Object Simulation -->
+                        <div class="hologram-container">
+                            <div class="holo-grid"></div>
+                            <div class="holo-core">
+                                <i data-lucide="terminal" class="holo-icon icon-1"></i>
+                                <i data-lucide="cpu" class="holo-icon icon-2"></i>
+                                <i data-lucide="atom" class="holo-icon icon-3"></i>
+                                <div class="holo-circle ring-1"></div>
+                                <div class="holo-circle ring-2"></div>
+                                <div class="holo-circle ring-3"></div>
+                            </div>
+                            <div class="holo-stats">
+                                <div class="holo-stat stat-1">
+                                    <span class="stat-num">98%</span>
+                                    <span class="stat-lbl" data-translate="stats.employment">Жұмысқа орналасу</span>
+                                </div>
+                                <div class="holo-stat stat-2">
+                                    <span class="stat-num">450+</span>
+                                    <span class="stat-lbl" data-translate="stats.grants">Грант саны</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Block -->
+            <div class="stats-section">
+                <div class="container">
+                    <div class="stats-grid" id="stats-counter-grid">
+                        <div class="stat-card">
+                            <div class="stat-card-icon"><i data-lucide="users"></i></div>
+                            <div class="stat-card-info">
+                                <h3 class="stat-card-num" data-val="1200">0+</h3>
+                                <p class="stat-card-lbl" data-translate="stats.students">Студенттер саны</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card-icon"><i data-lucide="award"></i></div>
+                            <div class="stat-card-info">
+                                <h3 class="stat-card-num" data-val="450">0+</h3>
+                                <p class="stat-card-lbl" data-translate="stats.grants">Мемлекеттік гранттар</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card-icon"><i data-lucide="calendar"></i></div>
+                            <div class="stat-card-info">
+                                <h3 class="stat-card-num" data-val="15">0</h3>
+                                <p class="stat-card-lbl" data-translate="stats.experience">Жылдық тәжірибе</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card-icon"><i data-lucide="building"></i></div>
+                            <div class="stat-card-info">
+                                <h3 class="stat-card-num" data-val="35">0+</h3>
+                                <p class="stat-card-lbl" data-translate="stats.partners">Серіктес компаниялар</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Info teaser -->
+            <div class="teaser-section">
+                <div class="container grid-2">
+                    <div class="teaser-info">
+                        <h2 class="section-title"><span data-translate="teaser.title">Колледждің басты мақсаты</span></h2>
+                        <p class="section-desc" data-translate="teaser.desc">
+                            Біз заманауи нарықта сұранысқа ие жоғары білікті IT мамандарды, инженерлерді және цифрлық технологтарды дайындаймыз. Бізде білім беру процесі тек теориямен шектелмейді, алғашқы курстан бастап тәжірибе мен нақты жобаларға негізделеді.
+                        </p>
+                        <a href="#about" class="btn btn-outline mt-4">
+                            <span data-translate="teaser.more">Толығырақ білу</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="director-teaser-card glass-panel">
+                        <div class="director-avatar-area">
+                            <div class="avatar-glow"></div>
+                            <div class="director-img-placeholder">
+                                <i data-lucide="user" class="large-icon"></i>
+                            </div>
+                        </div>
+                        <div class="director-words">
+                            <i data-lucide="quote" class="quote-icon"></i>
+                            <p class="director-quote-text" data-translate="about.directorQuoteTeaser">
+                                "Біздің колледж - бұл тек оқу орны емес, бұл болашақты бірге құратын таланттар мен креативті жастардың цифрлық қауымдастығы."
+                            </p>
+                            <span class="director-name" data-translate="about.directorName">Алиев Данияр Маратович</span>
+                            <span class="director-title" data-translate="about.directorTitle">NEO College Директоры</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specialties Slider Section -->
+            <div class="slider-section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title"><span data-translate="home.majorsTitle">Танымал мамандықтар</span></h2>
+                        <p class="section-desc" data-translate="home.majorsDesc">Колледждің ең сұранысқа ие және перспективалы білім беру бағдарламалары.</p>
+                    </div>
+
+                    <div class="slider-wrapper">
+                        <button class="slider-nav prev" id="slider-prev"><i data-lucide="chevron-left"></i></button>
+                        <div class="slider-track-container">
+                            <div class="slider-track" id="specialties-slider-track">
+                                <!-- Generated Dynamically -->
+                            </div>
+                        </div>
+                        <button class="slider-nav next" id="slider-next"><i data-lucide="chevron-right"></i></button>
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <a href="#specialties" class="btn btn-secondary">
+                            <span data-translate="home.allMajors">Барлық мамандықтар</span>
+                            <i data-lucide="layout-grid"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- News block teaser -->
+            <div class="news-teaser-section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title"><span data-translate="home.newsTitle">Соңғы жаңалықтар</span></h2>
+                        <p class="section-desc" data-translate="home.newsDesc">Колледж өміріндегі соңғы оқиғалар мен жаңалықтармен таныс болыңыз.</p>
+                    </div>
+
+                    <div class="news-grid-teaser" id="news-teaser-grid">
+                        <!-- Generated Dynamically -->
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <a href="#news" class="btn btn-outline">
+                            <span data-translate="home.allNews">Барлық жаңалықтар</span>
+                            <i data-lucide="newspaper"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT PAGE -->
+        <section class="page-section" id="page-about">
+            <div class="container">
+                <h1 class="page-title text-center"><span data-translate="about.title">Колледж туралы толық ақпарат</span></h1>
+                
+                <div class="about-grid grid-2 mt-4">
+                    <div class="glass-panel p-4">
+                        <h2 class="block-title"><i data-lucide="info"></i> <span data-translate="about.infoTitle">Біз туралы</span></h2>
+                        <p class="block-text" data-translate="about.infoDesc1">
+                            NEO College 2012 жылы негізі қаланған және қазіргі уақытта Қазақстанның озық цифрлық колледждерінің бірі болып табылады. Біздің оқу бағдарламаларымыз халықаралық стандарттарға және нарықтың өзекті сұраныстарына негізделген.
+                        </p>
+                        <p class="block-text mt-3" data-translate="about.infoDesc2">
+                            Колледж мемлекеттік лицензияға (№14012345) және ұлттық аккредиттеу агенттігінің аккредитациясына ие. Біздің түлектеріміз жетекші отандық және халықаралық IT-компанияларда табысты жұмыс істейді.
+                        </p>
+                        
+                        <div class="credentials-grid mt-4">
+                            <div class="credential-item">
+                                <div class="cred-icon"><i data-lucide="shield"></i></div>
+                                <div class="cred-info">
+                                    <h4 class="cred-title" data-translate="about.license">Лицензия</h4>
+                                    <p class="cred-val">№14012345 KZ</p>
+                                </div>
+                            </div>
+                            <div class="credential-item">
+                                <div class="cred-icon"><i data-lucide="check-circle"></i></div>
+                                <div class="cred-info">
+                                    <h4 class="cred-title" data-translate="about.accreditation">Аккредитация</h4>
+                                    <p class="cred-val" data-translate="about.accreditationVal">KAZ-QA (2025-2030)</p>
+                                </div>
+                            </div>
+                            <div class="credential-item">
+                                <div class="cred-icon"><i data-lucide="globe"></i></div>
+                                <div class="cred-info">
+                                    <h4 class="cred-title" data-translate="about.founded">Құрылған жылы</h4>
+                                    <p class="cred-val">2012 жыл</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel p-4 director-full-card">
+                        <h2 class="block-title"><i data-lucide="user-check"></i> <span data-translate="about.directorSpeech">Директордың сөзі</span></h2>
+                        <div class="director-full-content">
+                            <p class="block-text italic" data-translate="about.directorFullSpeech">
+                                "Құрметті абитуриенттер, студенттер және ата-аналар! Қазіргі әлем өте жылдам қарқынмен өзгеруде. Цифрлық технологиялар мен жасанды интеллект өміріміздің барлық саласына еніп жатыр. Сондықтан біздің мақсатымыз - тек диплом беру емес, студенттерді болашақта бәсекеге қабілетті болуға, жаңа жағдайларға тез бейімделуге және үнемі дамуға үйрету. Біз сіздерге заманауи кампусты, озық жабдықтарды және еліміздің ең үздік оқытушылары мен практиктерін ұсынамыз. Біздің қауымдастыққа қосылыңыз!"
+                            </p>
+                            <div class="director-signature">
+                                <span class="signature-name" data-translate="about.directorName">Алиев Данияр Маратович</span>
+                                <span class="signature-title" data-translate="about.directorTitle">NEO College Директоры</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- History Timeline -->
+                <div class="timeline-section mt-5">
+                    <h2 class="section-title text-center"><span data-translate="about.history">Колледж тарихы</span></h2>
+                    <div class="timeline mt-4" id="history-timeline">
+                        <!-- Filled by script -->
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="achievements-section mt-5">
+                    <h2 class="section-title text-center"><span data-translate="about.achievements">Жетістіктеріміз</span></h2>
+                    <div class="achievements-grid mt-4">
+                        <div class="achievement-card glass-panel">
+                            <div class="ach-icon"><i data-lucide="trophy" class="gold"></i></div>
+                            <h3 class="ach-title" data-translate="about.ach1">Top Digital College</h3>
+                            <p class="ach-desc" data-translate="about.ach1Desc">2025 жылы ҚР Оқу-ағарту министрлігінің нұсқасы бойынша ең үздік цифрлық колледж деп танылды.</p>
+                        </div>
+                        <div class="achievement-card glass-panel">
+                            <div class="ach-icon"><i data-lucide="graduation-cap" class="cyan"></i></div>
+                            <h3 class="ach-title" data-translate="about.ach2">WorldSkills Stars</h3>
+                            <p class="ach-desc" data-translate="about.ach2Desc">Студенттеріміз "Веб-әзірлеу" және "Робототехника" құзыреттіліктері бойынша ұлттық чемпионаттың жеңімпаздары атанды.</p>
+                        </div>
+                        <div class="achievement-card glass-panel">
+                            <div class="ach-icon"><i data-lucide="users" class="purple"></i></div>
+                            <h3 class="ach-title" data-translate="about.ach3">98% Employment</h3>
+                            <p class="ach-desc" data-translate="about.ach3Desc">Түлектеріміздің басым көпшілігі оқуды аяқтағаннан кейін алғашқы 3 ай ішінде жұмысқа орналасады.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPECIALTIES PAGE -->
+        <section class="page-section" id="page-specialties">
+            <div class="container">
+                <h1 class="page-title text-center"><span data-translate="specialties.title">Мамандықтар бөлімі</span></h1>
+                <p class="page-subtitle text-center" data-translate="specialties.subtitle">Өз болашағыңызды бізбен бірге таңдаңыз. Инновациялық және сұранысқа ие мамандықтар.</p>
+
+                <!-- Search and Filters -->
+                <div class="filter-panel glass-panel mt-4">
+                    <div class="search-bar-area">
+                        <i data-lucide="search" class="search-icon"></i>
+                        <input type="text" id="specialty-search" placeholder="Мамандықты іздеу..." data-translate-placeholder="specialties.searchPlaceholder">
+                    </div>
+                    <div class="filter-buttons" id="specialty-filter-btns">
+                        <button class="filter-btn active" data-filter="all"><span data-translate="filter.all">Барлығы</span></button>
+                        <button class="filter-btn" data-filter="it">IT</button>
+                        <button class="filter-btn" data-filter="robotics"><span data-translate="filter.robotics">Робототехника</span></button>
+                        <button class="filter-btn" data-filter="electronics"><span data-translate="filter.electronics">Электроника</span></button>
+                        <button class="filter-btn" data-filter="management"><span data-translate="filter.management">Менеджмент</span></button>
+                    </div>
+                </div>
+
+                <!-- Specialties Grid -->
+                <div class="specialties-grid mt-4" id="specialties-grid-container">
+                    <!-- Dynamic cards will go here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ADMISSION COMMISSION PAGE -->
+        <section class="page-section" id="page-admission">
+            <div class="container">
+                <h1 class="page-title text-center"><span data-translate="admission.title">Қабылдау комиссиясы</span></h1>
+                
+                <div class="admission-grid grid-2 mt-4">
+                    <!-- Documents & Timeline Info -->
+                    <div class="admission-info-block">
+                        <div class="glass-panel p-4 mb-4">
+                            <h2 class="block-title"><i data-lucide="file-text"></i> <span data-translate="admission.docsTitle">Қажетті құжаттар тізімі</span></h2>
+                            <ul class="docs-list mt-3">
+                                <li><i data-lucide="check" class="check-icon"></i> <span data-translate="admission.doc1">Оқуға түсу туралы өтініш</span></li>
+                                <li><i data-lucide="check" class="check-icon"></i> <span data-translate="admission.doc2">Негізгі орта/жалпы орта білім туралы аттестат (түпнұсқа)</span></li>
+                                <li><i data-lucide="check" class="check-icon"></i> <span data-translate="admission.doc3">№ 075-У формасындағы медициналық анықтама</span></li>
+                                <li><i data-lucide="check" class="check-icon"></i> <span data-translate="admission.doc4">4 дана фотосурет (көлемі 3x4 см)</span></li>
+                                <li><i data-lucide="check" class="check-icon"></i> <span data-translate="admission.doc5">Жеке куәлік немесе туу туралы куәлік (көшірмесі)</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="glass-panel p-4">
+                            <h2 class="block-title"><i data-lucide="calendar"></i> <span data-translate="admission.deadlinesTitle">Қабылдау мерзімі</span></h2>
+                            <div class="timeline-simple mt-3">
+                                <div class="t-step">
+                                    <span class="t-date" data-translate="admission.date1">20 маусым - 25 тамыз</span>
+                                    <p class="t-desc" data-translate="admission.date1Desc">Құжаттарды қабылдау (күндізгі оқу нысаны)</p>
+                                </div>
+                                <div class="t-step">
+                                    <span class="t-date" data-translate="admission.date2">15 шілде - 20 тамыз</span>
+                                    <p class="t-desc" data-translate="admission.date2Desc">Арнайы немесе шығармашылық емтихандар өткізу (қажет болған жағдайда)</p>
+                                </div>
+                                <div class="t-step">
+                                    <span class="t-date" data-translate="admission.date3">25 тамыз - 31 тамыз</span>
+                                    <p class="t-desc" data-translate="admission.date3Desc">Студенттер қатарына қабылдау туралы бұйрық</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Online Application Form with TG Simulator -->
+                    <div class="admission-form-block">
+                        <div class="glass-panel p-4 position-relative">
+                            <h2 class="block-title"><i data-lucide="send"></i> <span data-translate="admission.onlineApply">Онлайн өтініш беру</span></h2>
+                            
+                            <form id="online-admission-form" class="mt-3">
+                                <div class="form-group">
+                                    <label for="apply-name" data-translate="form.name">Аты-жөніңіз</label>
+                                    <input type="text" id="apply-name" required placeholder="Мысалы: Асанұлы Бауыржан">
+                                </div>
+                                <div class="form-group">
+                                    <label for="apply-phone" data-translate="form.phone">Телефон нөміріңіз</label>
+                                    <input type="tel" id="apply-phone" required placeholder="+7 (700) 000-00-00">
+                                </div>
+                                <div class="form-group">
+                                    <label for="apply-email" data-translate="form.email">Электрондық пошта</label>
+                                    <input type="email" id="apply-email" required placeholder="example@mail.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="apply-specialty" data-translate="form.specialty">Мамандық таңдау</label>
+                                    <select id="apply-specialty" required>
+                                        <option value="" disabled selected data-translate="form.selectSpecialty">Мамандықты таңдаңыз...</option>
+                                        <!-- Dynamic options -->
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="apply-file" data-translate="form.file">Аттестат немесе жеке куәлік жүктеу</label>
+                                    <div class="file-upload-area" id="file-dropzone">
+                                        <i data-lucide="upload-cloud" class="upload-icon"></i>
+                                        <p class="upload-text" id="file-upload-label" data-translate="form.uploadText">Файлды осында сүйреңіз немесе басыңыз</p>
+                                        <input type="file" id="apply-file" accept="image/*,application/pdf" style="display: none;">
+                                    </div>
+                                    <div class="file-preview-area" id="file-preview-box" style="display: none;">
+                                        <i data-lucide="file-check" class="success-icon"></i>
+                                        <span id="file-preview-name">file_name.pdf</span>
+                                        <button type="button" id="remove-file-btn" class="text-danger-btn"><i data-lucide="trash-2"></i></button>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-full btn-glow mt-4">
+                                    <span data-translate="form.submit">Өтінішті жіберу</span>
+                                    <i data-lucide="send"></i>
+                                </button>
+                            </form>
+
+                            <!-- Live Telegram Bot Preview -->
+                            <div class="tg-simulator-wrapper mt-4">
+                                <div class="tg-sim-header">
+                                    <div class="tg-sim-dot-group">
+                                        <span class="tg-sim-dot"></span>
+                                        <span class="tg-sim-dot"></span>
+                                        <span class="tg-sim-dot"></span>
+                                    </div>
+                                    <span class="tg-sim-title"><i data-lucide="send" class="tiny-icon"></i> Telegram Bot Live Preview</span>
+                                </div>
+                                <div class="tg-sim-body" id="tg-bot-preview-message">
+                                    <div class="tg-message-bubble system">
+                                        <p class="tg-message-text" data-translate="form.tgWaiting">Форма толтырылуын күтуде...</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <div class="faq-section mt-5">
+                    <h2 class="section-title text-center"><span data-translate="admission.faqTitle">Жиі қойылатын сұрақтар (FAQ)</span></h2>
+                    <div class="faq-accordion mt-4" id="faq-accordion-container">
+                        <!-- Loaded by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERNSHIPS PAGE -->
+        <section class="page-section" id="page-internships">
+            <div class="container">
+                <h1 class="page-title text-center"><span data-translate="internships.title">Тәжірибе және серіктестіктер</span></h1>
+                <p class="page-subtitle text-center" data-translate="internships.subtitle">Студенттеріміздің өндірістік тәжірибеден өтетін орындары мен негізгі серіктес компанияларымыз.</p>
+                
+                <div class="internships-grid grid-2 mt-4">
+                    <!-- List of Partners -->
+                    <div class="glass-panel p-4">
+                        <h2 class="block-title"><i data-lucide="briefcase"></i> <span data-translate="internships.partnersTitle">Серіктес компаниялар</span></h2>
+                        <p class="block-text mb-4" data-translate="internships.partnersDesc">
+                            Колледж түлектері мен студенттерінің тәжірибеден өтуі және болашақта жұмысқа орналасуы үшін Қазақстанның жетекші IT компаниялары және мемлекеттік мекемелерімен ынтымақтастық орнатқан.
+                        </p>
+                        <div class="partners-list" id="partners-company-list">
+                            <!-- Dynamically generated list -->
+                        </div>
+                    </div>
+
+                    <!-- Interactive Map Simulator -->
+                    <div class="glass-panel p-4 map-panel">
+                        <h2 class="block-title"><i data-lucide="map-pin"></i> <span data-translate="internships.mapTitle">Тәжірибе базаларының картасы</span></h2>
+                        <p class="block-text mb-3" data-translate="internships.mapDesc">Қала картасындағы компаниялар филиалдарының орналасуы. Толық ақпаратты көру үшін белгіні басыңыз.</p>
+                        
+                        <!-- Dynamic SVG Map Simulator -->
+                        <div class="svg-map-wrapper">
+                            <div class="svg-map-container" id="svg-map-container">
+                                <!-- SVGPracticeMap will be injected here -->
+                            </div>
+                            <!-- Map Popover Details -->
+                            <div class="map-popover" id="map-popover" style="display: none;">
+                                <button class="popover-close" id="popover-close"><i data-lucide="x"></i></button>
+                                <h4 class="popover-name" id="popover-title">Kaspi.kz</h4>
+                                <span class="popover-tag" id="popover-type">IT компания</span>
+                                <p class="popover-desc" id="popover-desc">Студенттерді әзірлеу, сараптама және өнімді басқару бағыты бойынша тәжірибеге қабылдайды.</p>
+                                <p class="popover-addr"><i data-lucide="map-pin"></i> <span id="popover-address">Астана қ., Мәңгілік Ел 8</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DORMITORY PAGE -->
+        <section class="page-section" id="page-dormitory">
+            <div class="container">
+                <h1 class="page-title text-center"><span data-translate="dormitory.title">Студенттер жатақханасы</span></h1>
+                
+                <div class="dormitory-grid grid-2 mt-4">
+                    <!-- General Information -->
+                    <div class="glass-panel p-4">
+                        <h2 class="block-title"><i data-lucide="home"></i> <span data-translate="dormitory.infoTitle">Жалпы ақпарат</span></h2>
+                        <p class="block-text mt-3" data-translate="dormitory.desc">
+                            Колледж қала сыртынан немесе басқа аймақтардан келген студенттерді заманауи және қауіпсіз жатақханамен қамтамасыз етеді. Жатақхана оқу ғимаратының жанында орналасқан.
+                        </p>
+
+                        <div class="dorm-details-list mt-4">
+                            <div class="dorm-detail-item">
+                                <div class="d-icon"><i data-lucide="users"></i></div>
+                                <div class="d-info">
+                                    <h4 class="d-title" data-translate="dormitory.capacity">Орын саны</h4>
+                                    <p class="d-val">450 орын (2 және 3 бөлмелі)</p>
+                                </div>
+                            </div>
+                            <div class="dorm-detail-item">
+                                <div class="d-icon"><i data-lucide="credit-card"></i></div>
+                                <div class="d-info">
+                                    <h4 class="d-title" data-translate="dormitory.payment">Айлық төлемі</h4>
+                                    <p class="d-val">15,000 ₸ / айына</p>
+                                </div>
+                            </div>
+                            <div class="dorm-detail-item">
+                                <div class="d-icon"><i data-lucide="shield-check"></i></div>
+                                <div class="d-info">
+                                    <h4 class="d-title" data-translate="dormitory.rulesTitle">Ережелері мен қауіпсіздік</h4>
+                                    <p class="d-val" data-translate="dormitory.rulesDesc">24/7 күзет, бейнебақылау, электронды өткізу жүйесі.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Amenities tags -->
+                        <div class="amenities-area mt-4">
+                            <h3 class="d-subtitle" data-translate="dormitory.facilities">Ыңғайлылықтар:</h3>
+                            <div class="tags-group">
+                                <span class="tag"><i data-lucide="wifi"></i> Wi-Fi (Жоғары жылдамдық)</span>
+                                <span class="tag"><i data-lucide="utensils"></i> <span data-translate="dormitory.kitchen">Ас үй</span></span>
+                                <span class="tag"><i data-lucide="activity"></i> <span data-translate="dormitory.gym">Спорт зал</span></span>
+                                <span class="tag"><i data-lucide="scissors"></i> <span data-translate="dormitory.laundry">Кір жуу бөлмесі</span></span>
+                                <span class="tag"><i data-lucide="book-open"></i> <span data-translate="dormitory.study">Оқу залы</span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 360 Interactive Tour simulator -->
+                    <div class="glass-panel p-4 tour-panel">
+                        <h2 class="block-title"><i data-lucide="navigation-2"></i> <span data-translate="dormitory.tourTitle">360° Виртуалды бөлме туры</span></h2>
+                        <p class="block-text mb-3" data-translate="dormitory.tourDesc">Тышқанның сол жақ батырмасын басып тұрып, бөлменің ішін көру үшін айналдырыңыз.</p>
+                        
+                        <div class="tour-360-container position-relative">
+                            <canvas id="dormitory-tour-canvas" width="600" height="400"></canvas>
+                            <!-- Controls overlay -->
+                            <div class="tour-controls">
+                                <button class="tour-btn" id="tour-room-1" title="Room A">1</button>
+                                <button class="tour-btn" id="tour-room-2" title="Room B">2</button>
+                                <button class="tour-btn" id="tour-room-3" title="Study Zone">3</button>
+                            </div>
+                            <div class="tour-instruction-overlay" id="tour-overlay-inst">
+                                <div class="inst-content">
+                                    <i data-lucide="move" class="large-icon pulse"></i>
+                                    <p data-translate="dormitory.dragInstruction">Шолу үшін басып сүйреңіз</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Rooms -->
+                <div class="dorm-rooms-gallery mt-5">
+                    <h2 class="section-title text-center"><span data-translate="dormitory.roomsGallery">Бөлмелер галереясы</span></h2>
+                    <div class="rooms-grid mt-4" id="dorm-rooms-grid">
+                        <!-- Injected by script -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY PAGE -->
+        <section class="page-section" id="page-gallery">
+            <div class="container">
+                <h1 class="page-title text-center"><span data-translate="gallery.title">Колледж Галереясы</span></h1>
+                
+                <!-- Filters -->
+                <div class="filter-panel glass-panel mt-4">
+                    <div class="filter-buttons" id="gallery-filter-btns">
+                        <button class="filter-btn active" data-filter="all"><span data-translate="filter.all">Барлығы</span></button>
+                        <button class="filter-btn" data-filter="campus"><span data-translate="gallery.campus">Кампус</span></button>
+                        <button class="filter-btn" data-filter="events"><span data-translate="gallery.events">Шаралар</span></button>
+                        <button class="filter-btn" data-filter="students"><span data-translate="gallery.studentLife">Студенттік өмір</span></button>
+                    </div>
+                </div>
+
+                <!-- Photo grid -->
+                <div class="gallery-grid mt-4" id="gallery-grid-container">
+                    <!-- Dynamic images/videos -->
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWS PAGE -->
+        <section class="page-section" id="page-news">
+            <div class="container">
+                <h1 class="page-title text-center"><span data-translate="news.title">Жаңалықтар мен оқиғалар</span></h1>
+                
+                <!-- Categories & Search -->
+                <div class="filter-panel glass-panel mt-4">
+                    <div class="search-bar-area">
+                        <i data-lucide="search" class="search-icon"></i>
+                        <input type="text" id="news-search" placeholder="Жаңалықтарды іздеу..." data-translate-placeholder="news.searchPlaceholder">
+                    </div>
+                    <div class="filter-buttons" id="news-filter-btns">
+                        <button class="filter-btn active" data-filter="all"><span data-translate="filter.all">Барлығы</span></button>
+                        <button class="filter-btn" data-filter="announcement"><span data-translate="news.announcements">Хабарландырулар</span></button>
+                        <button class="filter-btn" data-filter="educational"><span data-translate="news.education">Оқу процесі</span></button>
+                        <button class="filter-btn" data-filter="sport"><span data-translate="news.sport">Спорт & Мәдениет</span></button>
+                    </div>
+                </div>
+
+                <!-- News Grid -->
+                <div class="news-list-grid mt-4" id="news-list-grid-container">
+                    <!-- Loaded dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTS PAGE -->
+        <section class="page-section" id="page-contacts">
+            <div class="container">
+                <h1 class="page-title text-center"><span data-translate="contacts.title">Байланыс орталығы</span></h1>
+                
+                <div class="contacts-grid grid-2 mt-4">
+                    <!-- Contacts Information -->
+                    <div class="glass-panel p-4">
+                        <h2 class="block-title"><i data-lucide="phone"></i> <span data-translate="contacts.infoTitle">Байланыс ақпараты</span></h2>
+                        
+                        <div class="contacts-list mt-4">
+                            <div class="contact-item">
+                                <div class="c-icon"><i data-lucide="map-pin"></i></div>
+                                <div class="c-info">
+                                    <h4 class="c-title" data-translate="contacts.address">Мекенжайымыз</h4>
+                                    <p class="c-val" data-translate="contacts.addressVal">Астана қаласы, Мәңгілік Ел даңғылы, 55</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="c-icon"><i data-lucide="phone-call"></i></div>
+                                <div class="c-info">
+                                    <h4 class="c-title" data-translate="contacts.phone">Байланыс телефоны</h4>
+                                    <p class="c-val">+7 (7172) 55-00-55, +7 (707) 555-00-55</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="c-icon"><i data-lucide="mail"></i></div>
+                                <div class="c-info">
+                                    <h4 class="c-title">Email</h4>
+                                    <p class="c-val">info@neocollege.edu.kz</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Networks -->
+                        <div class="social-networks-area mt-4">
+                            <h3 class="d-subtitle" data-translate="contacts.socials">Әлеуметтік желілер:</h3>
+                            <div class="social-links-grid mt-2">
+                                <a href="https://instagram.com" target="_blank" class="social-link instagram"><i data-lucide="instagram"></i> Instagram</a>
+                                <a href="https://tiktok.com" target="_blank" class="social-link tiktok"><i data-lucide="music-2"></i> TikTok</a>
+                                <a href="https://youtube.com" target="_blank" class="social-link youtube"><i data-lucide="youtube"></i> YouTube</a>
+                                <a href="https://telegram.org" target="_blank" class="social-link telegram"><i data-lucide="send"></i> Telegram</a>
+                                <a href="https://facebook.com" target="_blank" class="social-link facebook"><i data-lucide="facebook"></i> Facebook</a>
+                            </div>
+                        </div>
+
+                        <!-- Instant QR Generator -->
+                        <div class="qr-box mt-4 border-top pt-4">
+                            <h3 class="d-subtitle mb-2" data-translate="contacts.qrShare">Бұл парақшаны бөлісу:</h3>
+                            <div class="qr-gen-wrapper">
+                                <div class="qr-code-canvas-container" id="qr-code-canvas-container">
+                                    <canvas id="page-qr-canvas"></canvas>
+                                </div>
+                                <div class="qr-info-side">
+                                    <p class="qr-instruction" data-translate="contacts.qrInstruction">Сайтқа жылдам өту үшін осы QR кодты телефоныңызбен сканерлеңіз.</p>
+                                    <button class="btn btn-secondary btn-sm mt-2" id="download-qr-btn">
+                                        <i data-lucide="download"></i>
+                                        <span data-translate="contacts.downloadQR">QR жүктеу</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Location Map + Feedback Form -->
+                    <div class="feedback-map-block">
+                        <!-- Location Map -->
+                        <div class="glass-panel p-4 mb-4">
+                            <h2 class="block-title"><i data-lucide="map"></i> <span data-translate="contacts.mapTitle">Интерактивті карта</span></h2>
+                            <!-- Simulated Map Graphic -->
+                            <div class="map-placeholder mt-3 position-relative">
+                                <div class="map-grid-pattern"></div>
+                                <div class="college-marker pulse">
+                                    <i data-lucide="graduation-cap"></i>
+                                    <div class="marker-pop">NEO College</div>
+                                </div>
+                                <div class="map-controls">
+                                    <button class="map-ctrl-btn"><i data-lucide="plus"></i></button>
+                                    <button class="map-ctrl-btn"><i data-lucide="minus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Feedback Form -->
+                        <div class="glass-panel p-4">
+                            <h2 class="block-title"><i data-lucide="message-square"></i> <span data-translate="contacts.feedbackTitle">Кері байланыс формасы</span></h2>
+                            <form id="feedback-form" class="mt-3">
+                                <div class="form-group">
+                                    <label for="fb-name" data-translate="form.name">Аты-жөніңіз</label>
+                                    <input type="text" id="fb-name" required placeholder="Бауыржан">
+                                </div>
+                                <div class="form-group">
+                                    <label for="fb-email" data-translate="form.email">Email немесе Телефон</label>
+                                    <input type="text" id="fb-email" required placeholder="example@mail.com немесе +7...">
+                                </div>
+                                <div class="form-group">
+                                    <label for="fb-message" data-translate="form.message">Хабарламаңыз</label>
+                                    <textarea id="fb-message" required rows="3" placeholder="Сұрағыңызды жазыңыз..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-full mt-2">
+                                    <span data-translate="form.sendMessage">Хабарлама жіберу</span>
+                                    <i data-lucide="arrow-right"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ADMIN PANEL PAGE -->
+        <section class="page-section" id="page-admin">
+            <div class="container">
+                <div class="admin-header-row mb-4">
+                    <div>
+                        <h1 class="page-title"><i data-lucide="shield-check"></i> <span data-translate="admin.title">Админ басқару панелі</span></h1>
+                        <p class="page-subtitle" data-translate="admin.subtitle">Платформаны басқару, өтінімдерді қарау және статистикалық талдау.</p>
+                    </div>
+                    <button class="btn btn-outline btn-sm" id="logout-admin-btn">
+                        <i data-lucide="log-out"></i>
+                        <span data-translate="admin.exit">Шығу</span>
+                    </button>
+                </div>
+
+                <!-- Dashboard Summary Statistics Cards -->
+                <div class="admin-dashboard-stats mb-4" id="admin-dashboard-grid">
+                    <!-- Dynamic Stats -->
+                </div>
+
+                <!-- Admin Tabs -->
+                <div class="admin-tabs-nav glass-panel mb-4">
+                    <button class="admin-tab-btn active" data-tab="applications">
+                        <i data-lucide="inbox"></i>
+                        <span data-translate="admin.tabApplications">Өтініштер</span>
+                        <span class="badge badge-accent" id="admin-app-count-badge">0</span>
+                    </button>
+                    <button class="admin-tab-btn" data-tab="majors-edit">
+                        <i data-lucide="graduation-cap"></i>
+                        <span data-translate="admin.tabMajors">Мамандықтарды қосу</span>
+                    </button>
+                    <button class="admin-tab-btn" data-tab="news-edit">
+                        <i data-lucide="newspaper"></i>
+                        <span data-translate="admin.tabNews">Жаңалық қосу</span>
+                    </button>
+                </div>
+
+                <!-- Admin Tab Content: Applications -->
+                <div class="admin-tab-content active" id="admin-tab-applications">
+                    <div class="glass-panel p-4 overflow-x-auto">
+                        <h3 class="block-title mb-3"><i data-lucide="list"></i> <span data-translate="admin.appsTitle">Келіп түскен өтінімдер</span></h3>
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th data-translate="form.name">Аты-жөні</th>
+                                    <th data-translate="form.phone">Телефон</th>
+                                    <th>Email</th>
+                                    <th data-translate="form.specialty">Мамандық</th>
+                                    <th data-translate="admin.file">Файл</th>
+                                    <th data-translate="admin.status">Статус</th>
+                                    <th data-translate="admin.actions">Әрекеттер</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-applications-table-body">
+                                <!-- Filled by JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Admin Tab Content: Add Majors -->
+                <div class="admin-tab-content" id="admin-tab-majors-edit">
+                    <div class="glass-panel p-4">
+                        <h3 class="block-title mb-3"><i data-lucide="plus-circle"></i> <span data-translate="admin.addMajorTitle">Жаңа мамандық қосу</span></h3>
+                        <form id="admin-add-major-form" class="admin-grid-form">
+                            <div class="form-group">
+                                <label for="major-code" data-translate="major.code">Мамандық коды</label>
+                                <input type="text" id="major-code" required placeholder="Мысалы: 06130100">
+                            </div>
+                            <div class="form-group">
+                                <label for="major-name-kk" data-translate="major.nameKk">Атауы (Қазақша)</label>
+                                <input type="text" id="major-name-kk" required placeholder="Мысалы: Бағдарламалау">
+                            </div>
+                            <div class="form-group">
+                                <label for="major-name-ru" data-translate="major.nameRu">Атауы (Орысша)</label>
+                                <input type="text" id="major-name-ru" required placeholder="Например: Программирование">
+                            </div>
+                            <div class="form-group">
+                                <label for="major-name-en" data-translate="major.nameEn">Атауы (Ағылшынша)</label>
+                                <input type="text" id="major-name-en" required placeholder="Example: Software Engineering">
+                            </div>
+                            <div class="form-group">
+                                <label for="major-category" data-translate="major.category">Категория</label>
+                                <select id="major-category" required>
+                                    <option value="it">IT</option>
+                                    <option value="robotics">Робототехника</option>
+                                    <option value="electronics">Электроника</option>
+                                    <option value="management">Менеджмент</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="major-duration" data-translate="major.duration">Оқу мерзімі</label>
+                                <input type="text" id="major-duration" required placeholder="Мысалы: 3 жыл 10 ай">
+                            </div>
+                            <div class="form-group">
+                                <label for="major-grants" data-translate="major.grants">Грант саны</label>
+                                <input type="number" id="major-grants" required min="0" placeholder="Мысалы: 50">
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="major-desc-kk" data-translate="major.descKk">Сипаттамасы (Қазақша)</label>
+                                <textarea id="major-desc-kk" required rows="3" placeholder="Мамандық туралы сипаттама..."></textarea>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="major-desc-ru" data-translate="major.descRu">Сипаттамасы (Орысша)</label>
+                                <textarea id="major-desc-ru" required rows="3" placeholder="Описание специальности..."></textarea>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="major-desc-en" data-translate="major.descEn">Сипаттамасы (Ағылшынша)</label>
+                                <textarea id="major-desc-en" required rows="3" placeholder="Description..."></textarea>
+                            </div>
+                            <div class="form-group full-width text-right">
+                                <button type="submit" class="btn btn-primary"><i data-lucide="save"></i> <span data-translate="admin.save">Сақтау</span></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Admin Tab Content: Add News -->
+                <div class="admin-tab-content" id="admin-tab-news-edit">
+                    <div class="glass-panel p-4">
+                        <h3 class="block-title mb-3"><i data-lucide="plus-circle"></i> <span data-translate="admin.addNewsTitle">Жаңа жаңалық қосу</span></h3>
+                        <form id="admin-add-news-form" class="admin-grid-form">
+                            <div class="form-group">
+                                <label for="news-title-kk" data-translate="news.titleKk">Тақырыбы (Қазақша)</label>
+                                <input type="text" id="news-title-kk" required placeholder="Мысалы: Жаңа зертхана ашылды">
+                            </div>
+                            <div class="form-group">
+                                <label for="news-title-ru" data-translate="news.titleRu">Тақырыбы (Орысша)</label>
+                                <input type="text" id="news-title-ru" required placeholder="Например: Открылась новая лаборатория">
+                            </div>
+                            <div class="form-group">
+                                <label for="news-title-en" data-translate="news.titleEn">Тақырыбы (Ағылшынша)</label>
+                                <input type="text" id="news-title-en" required placeholder="Example: New laboratory opened">
+                            </div>
+                            <div class="form-group">
+                                <label for="news-category" data-translate="news.category">Категория</label>
+                                <select id="news-category" required>
+                                    <option value="announcement" data-translate="news.announcements">Хабарландыру</option>
+                                    <option value="educational" data-translate="news.education">Оқу процесі</option>
+                                    <option value="sport" data-translate="news.sport">Спорт & Мәдениет</option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="news-content-kk" data-translate="news.contentKk">Мәтіні (Қазақша)</label>
+                                <textarea id="news-content-kk" required rows="4" placeholder="Жаңалық мәтіні..."></textarea>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="news-content-ru" data-translate="news.contentRu">Мәтіні (Орысша)</label>
+                                <textarea id="news-content-ru" required rows="4" placeholder="Текст новости..."></textarea>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="news-content-en" data-translate="news.contentEn">Мәтіні (Ағылшынша)</label>
+                                <textarea id="news-content-en" required rows="4" placeholder="Content..."></textarea>
+                            </div>
+                            <div class="form-group full-width text-right">
+                                <button type="submit" class="btn btn-primary"><i data-lucide="save"></i> <span data-translate="admin.save">Сақтау</span></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand-side">
+                <div class="logo-area mb-3">
+                    <div class="logo-icon"><i data-lucide="cpu" class="neon-icon"></i></div>
+                    <div class="logo-text"><span class="logo-main">NEO</span><span class="logo-sub">COLLEGE</span></div>
+                </div>
+                <p class="footer-motto" data-translate="footer.motto">Заманауи білім - жарқын болашақ кепілі.</p>
+                <p class="footer-copy">&copy; 2026 NEO College. All rights reserved.</p>
+            </div>
+            
+            <div class="footer-links-column">
+                <h4 class="footer-col-title" data-translate="footer.linksTitle">Платформа</h4>
+                <div class="footer-links-list">
+                    <a href="#home" data-translate="nav.home">Басты бет</a>
+                    <a href="#about" data-translate="nav.about">Колледж туралы</a>
+                    <a href="#specialties" data-translate="nav.specialties">Мамандықтар</a>
+                    <a href="#admission" data-translate="nav.admission">Қабылдау комиссиясы</a>
+                </div>
+            </div>
+
+            <div class="footer-links-column">
+                <h4 class="footer-col-title" data-translate="footer.extraTitle">Қосымша</h4>
+                <div class="footer-links-list">
+                    <a href="#internships" data-translate="nav.internships">Тәжірибе базалары</a>
+                    <a href="#dormitory" data-translate="nav.dormitory">Студенттер жатақханасы</a>
+                    <a href="#gallery" data-translate="nav.gallery">Галерея</a>
+                    <a href="#contacts" data-translate="nav.contacts">Байланыс</a>
+                </div>
+            </div>
+
+            <div class="footer-links-column contact-col">
+                <h4 class="footer-col-title">Контакты</h4>
+                <p class="contact-line"><i data-lucide="phone" class="tiny-icon"></i> +7 (7172) 55-00-55</p>
+                <p class="contact-line"><i data-lucide="mail" class="tiny-icon"></i> info@neocollege.edu.kz</p>
+                <div class="social-icons-row mt-2">
+                    <a href="https://instagram.com" target="_blank" class="social-icon-btn"><i data-lucide="instagram"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon-btn"><i data-lucide="youtube"></i></a>
+                    <a href="https://telegram.org" target="_blank" class="social-icon-btn"><i data-lucide="send"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SPECIALTY DETAILS MODAL -->
+    <div class="modal-backdrop" id="specialty-modal" style="display: none;">
+        <div class="modal-card glass-panel">
+            <button class="modal-close" id="specialty-modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-body" id="specialty-modal-body">
+                <!-- Filled dynamically by script -->
+            </div>
+        </div>
+    </div>
+
+    <!-- NEWS DETAIL MODAL -->
+    <div class="modal-backdrop" id="news-modal" style="display: none;">
+        <div class="modal-card glass-panel news-modal-card">
+            <button class="modal-close" id="news-modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-body" id="news-modal-body">
+                <!-- Filled dynamically by script -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ADMIN LOGIN MODAL -->
+    <div class="modal-backdrop" id="admin-login-modal" style="display: none;">
+        <div class="modal-card glass-panel admin-login-card">
+            <button class="modal-close" id="admin-login-modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-body">
+                <h3 class="block-title text-center mb-4"><i data-lucide="lock"></i> <span data-translate="admin.authTitle">Админ жүйесіне кіру</span></h3>
+                <form id="admin-login-form">
+                    <div class="form-group">
+                        <label for="admin-username" data-translate="admin.username">Логин</label>
+                        <input type="text" id="admin-username" required value="admin" placeholder="admin">
+                    </div>
+                    <div class="form-group">
+                        <label for="admin-password" data-translate="admin.password">Құпия сөз</label>
+                        <input type="password" id="admin-password" required value="admin123" placeholder="••••••••">
+                    </div>
+                    <p class="auth-hint text-center" data-translate="admin.authHint">Тест үшін логин: <b>admin</b>, пароль: <b>admin123</b></p>
+                    <div class="text-danger mb-3" id="admin-login-error" style="display: none;">Қате логин немесе пароль!</div>
+                    <button type="submit" class="btn btn-primary btn-full"><span data-translate="admin.enter">Кіру</span></button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- FLOATING CHAT / AI MODULES WIDGETS -->
+    
+    <!-- AI Advisor Floating Trigger -->
+    <div class="ai-floating-trigger" id="ai-advisor-trigger" title="AI Consultant">
+        <div class="trigger-glow"></div>
+        <i data-lucide="bot" class="ai-bot-icon"></i>
+        <span class="trigger-label">AI</span>
+    </div>
+
+    <!-- AI Advisor Panel (ChatGPT style) -->
+    <div class="ai-chat-panel glass-panel" id="ai-chat-panel" style="display: none;">
+        <div class="chat-header">
+            <div class="chat-header-title">
+                <div class="avatar-glow"></div>
+                <div class="chat-avatar"><i data-lucide="bot"></i></div>
+                <div class="chat-name-area">
+                    <span class="chat-name" data-translate="ai.advisorName">NEO AI Кеңесші</span>
+                    <span class="chat-status" data-translate="ai.online">Онлайн</span>
+                </div>
+            </div>
+            <div class="chat-header-actions">
+                <button class="chat-header-btn" id="ai-guide-toggle-btn" title="AI Voice Guide"><i data-lucide="volume-2"></i></button>
+                <button class="chat-header-btn" id="ai-test-trigger-btn" title="Career Test"><i data-lucide="graduation-cap"></i></button>
+                <button class="chat-header-btn" id="ai-chat-close"><i data-lucide="minus"></i></button>
+            </div>
+        </div>
+        
+        <div class="chat-body" id="ai-chat-messages">
+            <!-- Messages load dynamically -->
+        </div>
+
+        <form class="chat-footer" id="ai-chat-form">
+            <input type="text" id="ai-chat-input" placeholder="Сұрақ қойыңыз (мысалы: Грант саны қанша?)..." data-translate-placeholder="ai.chatPlaceholder" required autocomplete="off">
+            <button type="submit" class="chat-send-btn"><i data-lucide="send"></i></button>
+        </form>
+    </div>
+
+    <!-- AI Career Test Module (Full-Screen Overlay) -->
+    <div class="modal-backdrop test-backdrop" id="ai-test-modal" style="display: none;">
+        <div class="modal-card glass-panel test-card">
+            <button class="modal-close" id="ai-test-close"><i data-lucide="x"></i></button>
+            <div class="test-header">
+                <h3 class="test-main-title"><i data-lucide="sparkles" class="neon-icon"></i> <span data-translate="ai.testTitle">AI Мамандық таңдау тесті</span></h3>
+                <p class="test-main-subtitle" data-translate="ai.testSubtitle">20 сұрақ арқылы сіздің бейімділігіңізді анықтап, ең қолайлы мамандықты есептейміз.</p>
+            </div>
+
+            <!-- Start screen -->
+            <div class="test-step-content active" id="test-intro-step">
+                <div class="test-intro-visual">
+                    <i data-lucide="brain-circuit" class="giant-icon pulse-slow"></i>
+                </div>
+                <p class="test-intro-text" data-translate="ai.testIntro">
+                    Бұл психометриялық және интеллектуалдық тест сіздің қызығушылықтарыңызды, аналитикалық қабілеттеріңізді және жеке қасиеттеріңізді бағалайды. Нәтижесінде біздің колледж мамандықтары бойынша сәйкестік пайызын аласыз.
+                </p>
+                <button class="btn btn-primary btn-glow mt-4" id="start-test-btn">
+                    <span data-translate="ai.startTest">Тестті бастау</span>
+                    <i data-lucide="play"></i>
+                </button>
+            </div>
+
+            <!-- Question Screen -->
+            <div class="test-step-content" id="test-question-step" style="display: none;">
+                <div class="test-progress-bar-wrapper">
+                    <div class="progress-info">
+                        <span id="test-progress-num">Сұрақ: 1 / 20</span>
+                        <span id="test-progress-percent">5%</span>
+                    </div>
+                    <div class="test-progress-bg">
+                        <div class="test-progress-fill" id="test-progress-fill" style="width: 5%"></div>
+                    </div>
+                </div>
+
+                <div class="question-container mt-4">
+                    <h4 class="question-text" id="question-text">Сіз есептер шығарғанды және логикалық тапсырмаларды шешкенді ұнатасыз ба?</h4>
+                    <div class="options-grid mt-4" id="question-options">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Screen -->
+            <div class="test-step-content" id="test-result-step" style="display: none;">
+                <h4 class="result-title-text" data-translate="ai.testResult">Тест Нәтижесі</h4>
+                <p class="result-subtitle-text" data-translate="ai.testResultDesc">Сіздің жауаптарыңызға сәйкес келетін басым бағыттар мен мамандықтар:</p>
+                
+                <div class="result-grid mt-4">
+                    <!-- SVG Chart -->
+                    <div class="result-chart-side">
+                        <div class="chart-container-svg" id="result-radar-chart">
+                            <!-- Injected SVG radar or bar chart -->
+                        </div>
+                    </div>
+                    <!-- Detailed recommendations list -->
+                    <div class="result-rec-side" id="result-recommendations-list">
+                        <!-- Recommendations -->
+                    </div>
+                </div>
+
+                <div class="test-actions mt-4 text-center">
+                    <button class="btn btn-primary btn-glow" id="test-apply-specialty-btn">
+                        <span data-translate="ai.testApply">Мамандыққа өтініш беру</span>
+                        <i data-lucide="send"></i>
+                    </button>
+                    <button class="btn btn-secondary ml-2" id="restart-test-btn">
+                        <i data-lucide="refresh-cw"></i>
+                        <span data-translate="ai.restartTest">Қайта тапсыру</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Virtual Guide Speech overlay widget -->
+    <div class="ai-guide-widget" id="ai-guide-widget" style="display: none;">
+        <div class="guide-avatar-container">
+            <div class="guide-pulse-ring ring-1"></div>
+            <div class="guide-pulse-ring ring-2"></div>
+            <div class="guide-avatar">
+                <i data-lucide="volume-2" class="voice-wave-icon"></i>
+                <!-- Simulated Speaking Face avatar -->
+                <div class="speaking-mouth"></div>
+            </div>
+        </div>
+        <div class="guide-speech-bubble glass-panel">
+            <span class="guide-speaker-title">Neo Guide</span>
+            <p class="guide-text" id="ai-guide-text">Сәлеметсіз бе! Мен Neo College виртуалды гидімін. Төменнен оқығыңыз келетін тарауды таңдаңыз, мен дауыспен түсіндіремін.</p>
+            <div class="guide-controls-row">
+                <button class="guide-control-btn active" id="guide-speech-play-pause" title="Play/Pause"><i data-lucide="play"></i></button>
+                <button class="guide-control-btn" id="guide-speech-stop" title="Stop"><i data-lucide="square"></i></button>
+                <button class="guide-control-btn close" id="ai-guide-widget-close" title="Close"><i data-lucide="x"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive push notification toast element -->
+    <div class="push-notification-toast" id="push-toast" style="display: none;">
+        <div class="push-icon"><i data-lucide="bell"></i></div>
+        <div class="push-content">
+            <h4 class="push-title">NEO College хабарламасы</h4>
+            <p class="push-desc">Қабылдау комиссиясы жұмысын бастады!</p>
+        </div>
+        <button class="push-close" id="push-close-btn"><i data-lucide="x"></i></button>
+    </div>
+
+    <!-- Floating Help Utilities (WhatsApp & Telegragram) -->
+    <div class="floating-utils">
+        <a href="https://wa.me/77075550055" target="_blank" class="util-btn whatsapp-btn" title="WhatsApp Support">
+            <i data-lucide="phone"></i>
+            <span class="util-tooltip">WhatsApp</span>
+        </a>
+        <a href="https://t.me/neocollege_bot" target="_blank" class="util-btn telegram-btn" title="Telegram Support">
+            <i data-lucide="send"></i>
+            <span class="util-tooltip">Telegram</span>
+        </a>
+    </div>
+
+    <!-- Main JS Application script -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+/* ==========================================================================
+   NEO COLLEGE - ADMIN PANEL STYLES (2026-2027)
+   ========================================================================== */
+
+.admin-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1.5rem;
+}
+
+/* 1. DASHBOARD STATS CARDS */
+.admin-dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+}
+
+@media (max-width: 991px) {
+    .admin-dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .admin-dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+.admin-stat-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 110px;
+    transition: border var(--transition-fast);
+}
+
+.admin-stat-card:hover {
+    border-color: var(--border-hover);
+}
+
+.admin-stat-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.admin-stat-icon {
+    color: var(--neon-cyan);
+}
+
+.admin-stat-card:nth-child(2) .admin-stat-icon { color: var(--neon-magenta); }
+.admin-stat-card:nth-child(3) .admin-stat-icon { color: var(--neon-yellow); }
+.admin-stat-card:nth-child(4) .admin-stat-icon { color: var(--neon-purple); }
+
+.admin-stat-num {
+    font-size: 1.8rem;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    margin-top: 0.5rem;
+    margin-bottom: 0.2rem;
+    line-height: 1;
+}
+
+.admin-stat-trend {
+    font-size: 0.75rem;
+    color: var(--neon-green);
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+}
+
+.admin-stat-trend.down {
+    color: var(--neon-magenta);
+}
+
+/* 2. ADMIN TABS NAVIGATION */
+.admin-tabs-nav {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.5rem;
+}
+
+.admin-tab-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.65rem 1.25rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    transition: all var(--transition-fast);
+}
+
+.admin-tab-btn:hover {
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--text-primary);
+}
+
+.admin-tab-btn.active {
+    background: var(--accent-color);
+    color: #060814;
+}
+
+.admin-tab-btn.active .badge-accent {
+    background: #060814;
+    color: var(--neon-cyan);
+}
+
+.admin-tab-content {
+    display: none;
+    animation: fade-in 0.3s ease-out forwards;
+}
+
+.admin-tab-content.active {
+    display: block;
+}
+
+/* 3. APPLICATIONS TABLE */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.85rem;
+}
+
+.admin-table th, .admin-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+.admin-table th {
+    font-weight: 700;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.admin-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.01);
+}
+
+/* Status Labels */
+.status-badge {
+    display: inline-block;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.status-badge.pending {
+    background: rgba(255, 222, 0, 0.1);
+    color: var(--neon-yellow);
+    border: 1px solid var(--neon-yellow);
+}
+
+.status-badge.approved {
+    background: rgba(57, 255, 14, 0.1);
+    color: var(--neon-green);
+    border: 1px solid var(--neon-green);
+}
+
+.status-badge.rejected {
+    background: rgba(255, 0, 127, 0.1);
+    color: var(--neon-magenta);
+    border: 1px solid var(--neon-magenta);
+}
+
+.admin-actions-cell {
+    display: flex;
+    gap: 0.4rem;
+}
+
+.table-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border-color);
+    transition: all var(--transition-fast);
+}
+
+.table-btn.approve {
+    color: var(--neon-green);
+}
+
+.table-btn.approve:hover {
+    background: rgba(57, 255, 14, 0.1);
+    border-color: var(--neon-green);
+}
+
+.table-btn.reject {
+    color: var(--neon-magenta);
+}
+
+.table-btn.reject:hover {
+    background: rgba(255, 0, 127, 0.1);
+    border-color: var(--neon-magenta);
+}
+
+.table-link {
+    color: var(--neon-cyan);
+    font-weight: 600;
+    text-decoration: underline;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.table-link:hover {
+    color: var(--border-hover);
+}
+
+/* 4. ADMIN GRID FORMS (For adding News & Specialties) */
+.admin-grid-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+@media (max-width: 768px) {
+    .admin-grid-form {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Login Card styling overrides */
+.admin-login-card {
+    max-width: 420px;
+}
+
+.auth-hint {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.text-danger {
+    color: var(--neon-magenta);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
